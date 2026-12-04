@@ -1,15 +1,14 @@
 # Team Information
 
-**Course:** CS
+**Course:** Programiranje1
 
-**Semester:** Semester 1, first year
+**Semester:** Semester 1, 2026
 
-**Instructor:** /
-
-**Team name:** customerSupport
+**Team name:** FranciNaBalanci
 
 **Team members:**
 
-* Student 1's Student number - Lin Čadež - Student email - Student Github id
+* 63260044 - Lin Čadež - info@cadez.eu - lin-cadez
+* 63260212 - Maj Mohar - info@majmohar.eu - majmohar4
 
 Student numbers should just be the **numbers**.
